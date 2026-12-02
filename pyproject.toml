@@ -45,7 +45,7 @@ maintainers = [
 
 [project.optional-dependencies]
 http2 = [
-    "h2>=3,<5",
+    "h2>=4.3.0",
 ]
 socks = [
     "socksio==1.*",
